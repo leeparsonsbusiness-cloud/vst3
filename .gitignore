@@ -1,0 +1,6 @@
+# Build artifacts
+build/
+.DS_Store
+*.xcuserdata
+DerivedData/
+JUCE/
